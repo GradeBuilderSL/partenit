@@ -29,11 +29,12 @@ cryptographic fingerprint for audit.
 ## 5-minute quickstart
 
 ```bash
-pip install partenit-core partenit-agent-guard partenit-safety-bench \
-            partenit-policy-dsl partenit-decision-log partenit-adapters
+git clone https://github.com/GradeBuilderSL/partenit.git
+cd partenit
+./scripts/install.sh
 ```
 
-From source: `git clone https://github.com/GradeBuilderSL/partenit.git && cd partenit && ./scripts/install.sh`
+The packages are installed from source. They are not on PyPI yet.
 
 ```python
 from partenit.adapters import MockRobotAdapter
@@ -245,13 +246,14 @@ Built-in scenarios:
 
 ## Motor Compiler — zero-data motorics from URDF
 
-[Body Atlas](packages/body-atlas/) (Layer A of the Motor Compiler stack)
+[Body Atlas](partenit/packages/body-atlas/) (Layer A of the Motor Compiler stack)
 ships as a standalone SDK. Feed it a URDF, get back the body's mathematical
 passport — spectral basis, morphology descriptor, contact regimes, safety
 bounds — in seconds, with **no training data and no demonstrations**.
 
 ```bash
-pip install partenit-body-atlas[all]
+# from the root of the cloned repository
+pip install -e "partenit/packages/body-atlas[all]"
 partenit-atlas inspect /path/to/your_robot.urdf
 ```
 
