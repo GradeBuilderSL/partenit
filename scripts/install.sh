@@ -18,8 +18,8 @@ pip install -e partenit/packages/policy-dsl
 pip install -e partenit/packages/trust-engine
 pip install -e partenit/packages/agent-guard
 pip install -e partenit/packages/adapters
-pip install -e partenit/packages/safety-bench
 pip install -e partenit/packages/decision-log
+pip install -e partenit/packages/safety-bench
 
 echo "Готово. Проверка:"
 python -c "from partenit.agent_guard import GuardedRobot; from partenit.adapters import MockRobotAdapter; print('OK')"
