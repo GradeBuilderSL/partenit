@@ -253,6 +253,7 @@ bounds — in seconds, with **no training data and no demonstrations**.
 
 ```bash
 # from the root of the cloned repository
+# note: also needs the motor_compiler engine, which is not published in this repository
 pip install -e "partenit/packages/body-atlas[all]"
 partenit-atlas inspect /path/to/your_robot.urdf
 ```
